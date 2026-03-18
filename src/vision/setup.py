@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'control'
+package_name = 'vision'
 
 setup(
     name=package_name,
@@ -14,7 +14,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='jeffreyjene',
-    maintainer_email='jeffreyjene@todo.todo',
+    maintainer_email='jeffreyjene@gmail.com',
     description='TODO: Package description',
     license='TODO: License declaration',
     extras_require={
@@ -24,7 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'base_driver = control.base_driver:main',
+            'yolo_node = vision.yolo_node:main',
         ],
     },
 )

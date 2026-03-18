@@ -1,4 +1,13 @@
-/build
-/install
-/log
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+.env
 .vscode/
+*.engine
+*.onnx
+*.pt
+src/realsense-ros/
